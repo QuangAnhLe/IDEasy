@@ -14,6 +14,10 @@
 !.anyedit.properties
 !.ide.properties
 !.templateengine
+# The repo's own GitHub configuration (workflows, scripts, templates, prompts) is
+# part of the repository and must not be hidden by the ".*" rule above: new files
+# there were otherwise silently ignored and needed "git add -f".
+!.github/
 # Share Claude Code slash commands with the team, but keep local Claude settings ignored
 !.claude/
 .claude/*
